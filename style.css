@@ -1,0 +1,60 @@
+body {
+    background: #f7f8fa;
+    font-family: Arial, sans-serif;
+  }
+  
+  h2, h3 {
+    color: #FF6600;
+  }
+  
+  .card {
+    border-radius: 10px;
+  }
+  .card img {
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .btn {
+    margin-top: 10px;
+  }
+  
+  .form-group label {
+    font-weight: 600;
+  }
+  
+  .wizard-step {
+    max-width: 1000px;
+    margin: 0 auto 40px auto;
+    padding: 32px 40px;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+  }
+  
+  /* Upload box */
+  .upload-box {
+    width: 65px;
+    height: 65px;
+    border: 2px dashed #bbb;
+    border-radius: 8px;
+    color: #bbb;
+    font-size: 2rem;
+    text-align: center;
+    line-height: 60px;
+    background: #fafafa;
+  }
+  
+  @media (max-width: 991px) {
+    .wizard-step { 
+      max-width: 98%;
+      padding: 20px;
+    }
+  }
+  
+  @media (max-width: 767px) {
+    .wizard-step { padding: 12px 8px; }
+    .card img { height: 120px; }
+    .form-row .form-group { margin-bottom: 10px; }
+  }
+  

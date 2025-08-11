@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cloudnix Shop Onboarding</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="container mt-5">
+
+  <div class="wizard-step theme-selection-step">
+    <h2 class="mb-4">Apply a Theme</h2>
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <div class="card shadow-sm h-100">
+          <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=400&q=80"
+               class="card-img-top" alt="Bags Theme">
+          <div class="card-body text-center">
+            <h5 class="card-title">Bags Theme</h5>
+            <button class="btn btn-primary btn-block">Apply</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card shadow-sm h-100">
+          <img src="https://images.unsplash.com/photo-1454023492550-5696f8ff10e1?auto=format&fit=crop&w=400&q=80"
+               class="card-img-top" alt="Flex Theme">
+          <div class="card-body text-center">
+            <h5 class="card-title">Flex Theme</h5>
+            <button class="btn btn-primary btn-block">Apply</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card shadow-sm h-100">
+          <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=400&q=80"
+               class="card-img-top" alt="Chic Theme">
+          <div class="card-body text-center">
+            <h5 class="card-title">Chic Theme</h5>
+            <button class="btn btn-primary btn-block">Apply</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="btn btn-primary float-right next">Next</button>
+  </div>
+
+  <div class="wizard-step product-type-step d-none">
+    <h2 class="mb-4">Let's add a type, Category and Sub-category</h2>
+    <form>
+      <div class="form-group">
+        <label>Add product type</label>
+        <input type="text" class="form-control" placeholder="e.g. Physical or Digital"/>
+      </div>
+      <div class="form-group">
+        <label>Add a category (optional)</label>
+        <input type="text" class="form-control" placeholder="e.g. Shoes, Software"/>
+      </div>
+      <div class="form-group">
+        <label>Add a subcategory (optional)</label>
+        <input type="text" class="form-control" placeholder="e.g. Running Shoes"/>
+      </div>
+    </form>
+    <button class="btn btn-secondary back">Back</button>
+    <button class="btn btn-primary next">Next</button>
+  </div>
+
+  <div class="wizard-step product-details-step d-none">
+    <h2 class="mb-4">Let's add your first product</h2>
+    <div style="max-height:400px; overflow-y:auto;">
+      <h4>Basic Details</h4>
+      <div class="form-group">
+        <label>Product name</label>
+        <input type="text" class="form-control" placeholder="e.g. Anatomy book"/>
+      </div>
+      <div class="form-group">
+        <label>Product Description</label>
+        <textarea class="form-control" rows="3" placeholder="Input text"></textarea>
+      </div>
+      <div class="form-group">
+        <label>Add Image(s)</label>
+        <div class="upload-box">+</div>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="checkbox" id="skuCheck">
+        <label class="form-check-label" for="skuCheck">This product has an SKU code</label>
+        <input type="text" class="form-control mt-2" placeholder="e.g. PROD0001"/>
+      </div>
+      <div class="form-check mt-3">
+        <input class="form-check-input" type="checkbox" id="hsnCheck">
+        <label class="form-check-label" for="hsnCheck">This product has an HSN/SAC code</label>
+        <input type="text" class="form-control mt-2" placeholder="e.g. PROD0001"/>
+      </div>
+
+      <hr/>
+
+      <h4>Pricing Details</h4>
+      <div class="form-check mb-3">
+        <input class="form-check-input" type="checkbox" id="gstInclusive">
+        <label class="form-check-label" for="gstInclusive">Price inclusive of GST</label>
+      </div>
+      <div class="form-row">
+        <div class="form-group col-md-4">
+          <label>Net price</label>
+          <input type="number" class="form-control" placeholder="e.g. 80"/>
+        </div>
+        <div class="form-group col-md-4">
+          <label>List price</label>
+          <input type="number" class="form-control" placeholder="e.g. 100"/>
+        </div>
+        <div class="form-group col-md-4">
+          <label>GST rate</label>
+          <input type="number" class="form-control" placeholder="e.g. 20"/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group col-md-4">
+          <label>Discount percentage</label>
+          <input type="number" class="form-control" placeholder="e.g. 40"/>
+        </div>
+        <div class="form-group col-md-4">
+          <label>Shipping charges (if any)</label>
+          <input type="number" class="form-control" placeholder="e.g. 40"/>
+        </div>
+        <div class="form-group col-md-4">
+          <label>Stock level</label>
+          <input type="number" class="form-control" placeholder="e.g. 110"/>
+        </div>
+      </div>
+    </div>
+    <button class="btn btn-secondary back">Back</button>
+    <button class="btn btn-success">Finish</button>
+  </div>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<script>
+$(document).ready(function(){
+  $('.next').click(function(){
+    $(this).closest('.wizard-step').addClass('d-none').next('.wizard-step').removeClass('d-none');
+  });
+  $('.back').click(function(){
+    $(this).closest('.wizard-step').addClass('d-none').prev('.wizard-step').removeClass('d-none');
+  });
+
+   $('#hsnCheck').siblings('input[type="text"]').hide();
+  
+  $('#hsnCheck').change(function(){
+    if($(this).is(':checked')){
+      $(this).siblings('input[type="text"]').show();
+    } else {
+      $(this).siblings('input[type="text"]').hide();
+    }
+  });
+});
+</script>
+</body>
+</html>
+
+
+  
